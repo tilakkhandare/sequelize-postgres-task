@@ -1,0 +1,15 @@
+{
+  "name": "sequelize-postgres-task",
+  "version": "1.0.0",
+  "description": "Set up a PostgreSQL database and connect it using Sequelize in a Node app.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.5"
+  }
+}
